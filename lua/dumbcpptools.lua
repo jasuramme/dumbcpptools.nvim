@@ -6,7 +6,7 @@ local default_settings = {
 }
 
 M.setup = function(opts)
-    m.settings = vim.tbl_extend("force", default_settings, opts or {})
+    M.settings = vim.tbl_extend("force", default_settings, opts or {})
 end
 
 local ts_utils = require("nvim-treesitter.ts_utils")
